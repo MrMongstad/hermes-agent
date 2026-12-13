@@ -2613,12 +2613,6 @@ OPTIONAL_ENV_VARS = {
         "https://app.honcho.dev", tools=["honcho_context"]),
     "HONCHO_BASE_URL": _tool("Base URL for self-hosted Honcho instances (no API key needed)",
         "Honcho base URL (e.g. http://localhost:8000)", password=None),
-    # ── Hindsight ──
-    "HINDSIGHT_API_KEY": _tool("Hindsight API key for graph-aware persistent memory",
-        "Hindsight API key", "https://hindsight.vectorize.io", tools=["hindsight_recall"]),
-    "HINDSIGHT_API_URL": _tool(
-        "Base URL for the Hindsight API (default: https://api.hindsight.vectorize.io)",
-        "Hindsight API URL", password=None, advanced=True),
     # ── Supermemory ──
     "SUPERMEMORY_API_KEY": _tool("Supermemory API key for conversation-scoped persistent memory",
         "Supermemory API key", "https://supermemory.ai", tools=["supermemory_search"]),
